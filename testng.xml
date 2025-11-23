@@ -1,0 +1,64 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="BrowserStack Parallel Suite" parallel="tests" thread-count="5">
+
+    <!-- Test 1: Chrome - Windows 11 -->
+    <test name="Chrome-Windows">
+        <parameter name="os" value="Windows"/>
+        <parameter name="osVersion" value="11"/>
+        <parameter name="browser" value="chrome"/>
+        <parameter name="browserVersion" value="latest"/>
+        <parameter name="device" value=""/>
+        <classes>
+            <class name="Tests.ScrapeTest"/>
+        </classes>
+    </test>
+
+    <!-- Test 2: Firefox - Windows 10 -->
+    <test name="Firefox-Windows">
+        <parameter name="os" value="Windows"/>
+        <parameter name="osVersion" value="10"/>
+        <parameter name="browser" value="firefox"/>
+        <parameter name="browserVersion" value="latest"/>
+        <parameter name="device" value=""/>
+        <classes>
+            <class name="Tests.ScrapeTest"/>
+        </classes>
+    </test>
+
+    <!-- Test 3: Safari - macOS Ventura -->
+    <test name="Safari-macOS">
+        <parameter name="os" value="OS X"/>
+        <parameter name="osVersion" value="Ventura"/>
+        <parameter name="browser" value="safari"/>
+        <parameter name="browserVersion" value="latest"/>
+        <parameter name="device" value=""/>
+        <classes>
+            <class name="Tests.ScrapeTest"/>
+        </classes>
+    </test>
+
+    <!-- Test 4: Mobile - iPhone 14 -->
+    <test name="iPhone14">
+        <parameter name="os" value=""/>
+        <parameter name="osVersion" value=""/>
+        <parameter name="browser" value="safari"/>
+        <parameter name="browserVersion" value=""/>
+        <parameter name="device" value="iPhone 14"/>
+        <classes>
+            <class name="Tests.ScrapeTest"/>
+        </classes>
+    </test>
+
+    <!-- Test 5: Mobile - Samsung Galaxy S23 -->
+    <test name="Galaxy-S23">
+        <parameter name="os" value=""/>
+        <parameter name="osVersion" value=""/>
+        <parameter name="browser" value="chrome"/>
+        <parameter name="browserVersion" value=""/>
+        <parameter name="device" value="Samsung Galaxy S23"/>
+        <classes>
+            <class name="Tests.ScrapeTest"/>
+        </classes>
+    </test>
+
+</suite>
